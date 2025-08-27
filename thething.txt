@@ -1,0 +1,8 @@
+"thething"
+{
+    "title"        "The Thing"
+    "version"      "0.01"
+    "author"       "Dayflare"
+    "menusystem"   "1"
+    "base"         "base"
+} 
